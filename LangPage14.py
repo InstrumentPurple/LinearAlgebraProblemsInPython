@@ -1,5 +1,6 @@
 #!/usr/bin/python
 
+# Problems from "Calculus of Several Variables" by Serge Lang
 
 import sys
 from pathlib import Path
@@ -38,3 +39,9 @@ print(A.isParallel(B)) #book agrees
 A.set([1,4],[-3,5])
 B.set([5,7],[9,6])
 print(B.isParallel(A)) #book agrees
+
+
+
+
+
+
