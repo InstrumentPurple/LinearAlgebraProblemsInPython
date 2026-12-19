@@ -90,6 +90,7 @@ B.vals = [3.0,5.0]
 C = lp.Vec(2)
 C.vals = [50.0 ,-18.5]
 print(A.dotp(B)==A.dotp(C))
+print(B.eq(C))
 
 # LP agrees
 #book says nothing
