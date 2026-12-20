@@ -25,8 +25,10 @@ def isAllInts(checkThis):
 
 def crayLoopIt1(idk: lp.Matrix):
     for i in range(1,30):
-        print(i)
-        idk.giveFreeVars([float(i)]).print()
+        got = idk.giveFreeVars([float(i)])
+        if isAllInts(got):
+            print(i)
+            print(got)
         print()
         print()
     for i in range(1,30):
