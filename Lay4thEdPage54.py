@@ -28,14 +28,16 @@ def crayLoopIt1(idk: lp.Matrix):
         got = idk.giveFreeVars([float(i)])
         if isAllInts(got):
             print(i)
-            print(got.print())
+            got.print()
         print()
-        print()
+
     for i in range(1,30):
-        print(-i)
-        idk.giveFreeVars([float(-i)]).print()
+        got = idk.giveFreeVars([float(-i)])
+        if isAllInts(got):
+            print(-i)
+            got.print()
         print()
-        print()
+
 
 
 
