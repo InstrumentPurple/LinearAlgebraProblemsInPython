@@ -28,7 +28,7 @@ def crayLoopIt1(idk: lp.Matrix):
         got = idk.giveFreeVars([float(i)])
         if isAllInts(got):
             print(i)
-            print(got)
+            print(got.print())
         print()
         print()
     for i in range(1,30):
@@ -36,16 +36,8 @@ def crayLoopIt1(idk: lp.Matrix):
         idk.giveFreeVars([float(-i)]).print()
         print()
         print()
-        
-def crayLoopIt2(idk: lp.Matrix):
-    for i in range(1,10):
-        for j in range(1, 10):
-            found=idk.giveFreeVars([float(i), float(j)])
-            if isAllInts(found):
-                print(i,j)
-                found.print()
-                print()
-                print()
+
+
 
 
 
@@ -89,9 +81,9 @@ zero = lp.Vec(4)
 print()
 togetherAndMoveSide2 = lp.convertColVecsToMatrix(sodmBiCarb,citric,sodmCitrate.scale(-1.0),water.scale(-1.0),carbonDi.scale(-1.0),zero)
 print("problem 7")
-# any you'd like. looks like 3 is what Lay wanted
-crayLoopIt2(togetherAndMoveSide2)
 
+# any you'd like. looks like 3 is what Lay wanted
+crayLoopIt1(togetherAndMoveSide2)
 
 print("###################################")
 print("problem example")
@@ -112,7 +104,5 @@ zero_ = lp.Vec(3)
 
 together = lp.convertColVecsToMatrix(propane, Ox, co2.scale(-1.0), water_.scale(-1.0), zero_)
 
-print()
-print()
 
-crayLoopIt2(together)
+crayLoopIt1(together)
