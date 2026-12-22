@@ -53,7 +53,7 @@ mol4 = lp.Vec(3)
 mol4.vals = [0.0,2.0,1.0]
 
 togetherAndMoveSide = lp.convertColVecsToMatrix(mol1,mol2, mol3.scale(-1.0), mol4.scale(-1.0))
-togetherAndMoveSide.findx().scale(3.0).toColMatrix().closeInts().print() # scale by 3 to get back integers
+togetherAndMoveSide.findx().scale(-3.0).toColMatrix().closeInts().print() # scale by 3 to get back integers
 
 # problem 7
 
