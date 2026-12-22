@@ -13,7 +13,7 @@ sys.path.append(str(target_dir))
 import lp
 import sympy
 
-
+zero_ = lp.Vec(3)
 
 
 def isAllInts(checkThis):
@@ -52,8 +52,8 @@ mol3.vals = [1.0,0.0,0.0]
 mol4 = lp.Vec(3)
 mol4.vals = [0.0,2.0,1.0]
 
-togetherAndMoveSide = lp.convertColVecsToMatrix(mol1,mol2, mol3.scale(-1.0), mol4.scale(-1.0))
-togetherAndMoveSide.findx().scale(-3.0).toColMatrix().closeInts().print() # scale by 3 to get back integers
+togetherAndMoveSide = lp.convertColVecsToMatrix(mol1,mol2, mol3.scale(-1.0), mol4.scale(-1.0), zero_)
+crayLoopIt1(togetherAndMoveSide)
 
 # problem 7
 
@@ -97,7 +97,7 @@ co2.vals = [1.0,0.0,2.0]
 water_ = lp.Vec(3)
 water_.vals = [0.0,2.0,1.0]
 
-zero_ = lp.Vec(3)
+
 
 together = lp.convertColVecsToMatrix(propane, Ox, co2.scale(-1.0), water_.scale(-1.0), zero_)
 
