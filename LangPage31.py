@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 
 # Add the parent or target directory to sys.path
-target_dir = Path(__file__).resolve().parent.parent / "../"
+target_dir = Path(__file__).resolve().parent.parent / "./"
 sys.path.append(str(target_dir))
 
 
