@@ -17,7 +17,7 @@ import sympy
 import math
 
 # This page is about the clasic diet problem. This is best solved
-# using the simplex method but if your columns and rows and the 
+# using the simplex method but if your columns and rows are the 
 # right numbers (n,n+1) then simple row reduction will yeild a
 # good solution.
 
@@ -28,7 +28,6 @@ SoyFlower = lp.Vec(3)
 SoyFlower.vals=[51.0,34.0,7.0]
 Whey = lp.Vec(3)
 Whey.vals=[13.0,74.0,1.1]
-
 
 gramsPerDay = lp.Vec(3)
 gramsPerDay.vals=[33.0,45.0,3.0]
