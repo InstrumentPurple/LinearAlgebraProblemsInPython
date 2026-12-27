@@ -16,7 +16,7 @@ import lp
 import sympy
 import math
 
-# This page is about the clasic diet problem. This is best solved
+# This page is about the classic diet problem. This is best solved
 # using the simplex method but if your columns and rows are the 
 # right numbers (n,n+1) then simple row reduction will yeild a
 # good solution.
