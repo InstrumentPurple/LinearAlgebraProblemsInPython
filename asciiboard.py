@@ -5,7 +5,7 @@ class Board:
         self.board = []
         self.cell = " "
         self.row = []
-        self.rowSize = 50
+        self.rowSize = 30
         self.colSize = 70
         for j in range(0,self.colSize):
             self.row.append(self.cell)
@@ -17,6 +17,7 @@ class Board:
             for j in range(0,self.colSize):
                 print(self.board[i][j] + " ", end="")
             print()
+
     def plotFromOrigin(self, point: list[float]):
         if len(point) != 2:
             return
