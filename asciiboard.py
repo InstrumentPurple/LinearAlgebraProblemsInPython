@@ -5,13 +5,13 @@ class Board:
         self.board = []
         self.cell = " "
         self.row = []
-        self.rowSize = 30
+        self.rowSize = 35
         self.colSize = 70
         for j in range(0,self.colSize):
             self.row.append(self.cell)
         for i in range(0,self.rowSize):
             self.board.append(copy.deepcopy(self.row))
-
+        self.board[0][0]="."
     def show(self):
         for i in range(0, self.rowSize):
             for j in range(0,self.colSize):
